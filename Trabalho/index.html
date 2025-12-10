@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+   
+    <!-- Biblioteca de ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <!-- Estilos ligados à página -->
+    <link rel="stylesheet" href="src/styles/styles.css">
+    <link rel="stylesheet" href="src/styles/header.css">
+    <link rel="stylesheet" href="src/styles/home.css">
+    <link rel="stylesheet" href="src/styles/menu.css">
+    <link rel="stylesheet" href="src/styles/testimonials.css">
+    <link rel="stylesheet" href="src/styles/footer.css">
+
+
+    <!-- Ligação com Jquery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+    <!-- Biblioteca de animação -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+
+</head>
+<body>
+    <header>
+        <!-- Área de navegação-->
+        <nav id="navbar">  
+            <i class="fa-solid fa-burger" id="nav_logo"> Your Food</i>
+
+
+
+
+
+
+
+
+            <ul id="nav_list">
+                <li class="nav-item active">
+                    <a href="#home" onclick="mudarTela('home')">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu" onclick="mudarTela('menu')">Cardápio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials" onclick="mudarTela('testimonials')">Avaliações</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" onclick="mudarTela('contact')">Contato</a>
+                </li>
+                </li>
+                <li class="nav-item">
+                    <a href="#signup" onclick="mudarTela('signup')">Login</a>
+                </li>
+            </ul>
+
+
+
+
+
+
+
+
+            <button class="btn-default">Peça aqui</button>
+
+
+
+
+
+
+
+
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+
+
+
+
+
+
+
+        <!-- Área de navegação (Versão mobile) -->
+        <div id="mobile_menu">
+             <ul id="mobile_nav_list">
+                <li class="nav_item">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav_item">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav_item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+                <li class="nav_item">
+                    <a href="#contact">Contato</a>
+                </li>
+                <li class="nav_item">
+                    <a href="#aboutus">Sobre nós</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#signup">Entrar</a>
+                </li>
+            </ul>
+
+
+
+
+
+
+
+
+            <button class="btn-default">Peça aqui</button>
+        </div>
+    </header>
+
+
+    <main id="content">
+
+
+
+
+        <!-- Página inicial -->
+        <section id="home" class="section active">
+            <div id="cta">
+                <h1 class="title">
+                    O sabor que vai até
+                    <span>você</span>
+                </h1>
+                <p class="description">
+                    Um restaurante com uma grande variedade de sabores e sentimentos.
+                </p>
+                <!--Call to action (Botões para ver cardápio, ligar e ícones das redes sociais)-->
+                <div id="cta-buttons">
+                    <a href="#menu" class="btn-default" onclick="mudarTela('menu')">
+                        Ver Cardápio
+                    </a>
+                   
+                    <a href="tel= +12345678" id="phone_button">
+                        <button class="btn-default">
+                            <i class="fa-solid fa-phone"></i>
+                            +12345678
+                        </button>
+                    </a>
+                </div>
+
+
+
+
+
+
+
+
+                <div class="social-media-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+           
+            <!-- Prato giratório -->
+            <div id="banner">
+                <img src="src/images/pratoTelaInicial.png" alt="">
+            </div>
+        </section>
+
+
+        <!-- Cardápio -->
+        <section id="menu" class="section">
+            <h2 class="section-title">Cardápio</h2>
+            <h3 class="section-subtitle">Comidas</h3>
+
+
+            <div id="dishes"> <!-- Cada comida segue o mesmo padrão de estrutura  -->
+
+
+                <!-- Comida Italiana -->
+                <a href="Italiana.html">
+                    <div id="dish">
+                        <img src="src/images/pizza.jpg" alt="" class="dish-image">
+
+
+                        <h3 class="comida-title">
+                            Italiana
+                        </h3>
+
+
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            (500+)
+                        </div>
+
+
+                        <div class="dish-price">
+                            R$20,00
+                        </div>
+                    </div>
+                </a>
+               
+                <!-- Comida Chinesa -->
+                <a href="Chinesa.html">
+                    <div id="dish">
+                        <img src="src/images/comidachinesa.jpg" alt="" class="dish-image">
+
+
+                        <h3 class="comida-title">
+                            Chinesa
+                        </h3>
+
+
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            (500+)
+                        </div>
+
+
+                        <div class="dish-price">
+                            R$20,00
+                        </div>
+                    </div>
+                </a>
+               
+                <!-- Comida Japonesa -->
+                <a href="Japonesa.html">
+                    <div id="dish">
+                        <img src="src/images/comidajaponesa.jpg" alt="" class="dish-image">
+
+
+                        <h3 class="comida-title">
+                            Japonesa
+                        </h3>
+
+
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            (500+)
+                        </div>
+
+
+                        <div class="dish-price">
+                            R$20,00
+                        </div>
+                    </div>
+                </a>
+               
+                <!-- Comida Brasileira -->
+                <a href="Brasileira.html">
+                    <div id="dish">
+                        <img src="src/images/coxinha.jpg" alt="" class="dish-image">
+
+
+                        <h3 class="comida-title">
+                            Brasileira
+                        </h3>
+
+
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            (500+)
+                        </div>
+
+
+                        <div class="dish-price">
+                            R$20,00
+                        </div>
+                    </div>
+                </a>
+                   
+            </div>
+
+
+        </section>
+
+
+        <!-- Depoimentos -->
+        <section id="testimonials" class="section">
+            <video autoplay muted src="src/images/video.mp4" id="testimonial_video" alt="" ></video>
+
+
+            <div id="testimonials_content">
+                <h2 class="section-title">
+                    Avaliações
+                </h2>
+                <h3 class="section-subtitle">
+                   
+                </h3>
+
+
+                <div id="feedbacks">
+                    <div class="feedback">
+                        <img src="" class="feedback-avatar">
+
+
+                        <div class="feedback-content">
+                            <p>
+                                Thalys Regis Galvão
+                                <p>
+                                    "O restaurante  oferece uma experiência agradável para quem busca boa comida e um ambiente acolhedor.
+                                     O atendimento é atencioso e rápido, e os funcionários demonstram simpatia e preparo para orientar
+                                     os clientes nas escolhas do cardápio. Os pratos chegam bem servidos, com apresentação caprichada e sabor consistente.
+                                      O preço é justo pelo que é oferecido, e o local mantém boa higiene e organização.
+                                       É uma ótima opção tanto para almoços rápidos quanto para jantares tranquilos com amigos ou família. Recomendo a visita!"
+                                </p>
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="feedback">
+                        <img src="src/images/fulano.jpg" class="feedback-avatar">
+
+
+                        <div class="feedback-content">
+                            <p>
+                                Pinguim
+                                <p>
+                                    O restaurante é deplorável, a higienização é inexistente, funcionários lhe tratando mal, a comida veio estragada,
+                                     e fui procurar o gerente e ele era condizente com tudo isso. Não recomendo esse lixo nem pro meu maior e pior inimigo
+                                </p>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-default">
+                    Ver mais avaliações
+                </button>
+            </div>
+
+
+        </section>
+
+
+        <!-- Login -->
+        <section id="signup" class="section">
+            <div class="container" >
+                <h2>Login</h2>
+
+
+                <form id="loginForm">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="seu@exemplo.com" required>
+
+
+
+
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" placeholder="Digite sua senha" required>
+
+
+
+
+                    <button type="submit" class="btn-default" onclick="mudarTela('menu')" style="width:100%;margin-top:10px;">Entrar</button>
+                </form>
+
+
+                <p id="mensagem" style="margin-top:15px;"></p>
+            </div>
+        </section>
+
+
+    </main>
+
+
+    <footer>
+        <section id="contact" class="section">
+            <div id="footer_items"></div>
+                <p id="copyright">
+                    &copy 2025 Nome
+                </p>
+
+
+                <div class="social-media-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+            <img src="src/images/svg.png" id="footer_image" alt="">
+        </section>
+    </footer>
+    <script src="src/javascript/script.js"></script>
+</body>
+</html>
